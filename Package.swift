@@ -13,9 +13,9 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/pointfreeco/swift-composable-architecture", .upToNextMinor(from: "1.25.0")),
-        .package(url: "https://github.com/google/GoogleSignIn-iOS", .upToNextMinor(from: "9.1.0")),
-        .package(url: "https://github.com/facebook/facebook-ios-sdk", .upToNextMinor(from: "18.0.0")),
+        .package(url: "https://github.com/pointfreeco/swift-composable-architecture", .upToNextMinor(from: "1.26.2")),
+        .package(url: "https://github.com/google/GoogleSignIn-iOS", .upToNextMinor(from: "10.1.0")),
+        .package(url: "https://github.com/facebook/facebook-ios-sdk", .upToNextMinor(from: "19.0.1")),
     ],
     targets: [
         .target(
